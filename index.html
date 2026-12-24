@@ -35,8 +35,8 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--ink);outline-of
 <style>
 #app{height:100%}
 .home{min-height:100%;display:flex;flex-direction:column;background:var(--sea2)}
-.poster{position:relative;flex:1;min-height:330px;overflow:hidden}.poster>svg{position:absolute;inset:0;width:100%;height:100%}
-.poster h1{position:absolute;inset-inline:16px;top:calc(62px + env(safe-area-inset-top));font-size:clamp(42px,12vw,76px);color:var(--ink);max-width:7.2em;line-height:.92}
+.poster{position:relative;flex:1;min-height:clamp(330px,84vw,560px);overflow:hidden}.poster>svg{position:absolute;inset:0;width:100%;height:100%}
+.poster h1{position:absolute;inset-inline:16px;top:calc(62px + env(safe-area-inset-top));font-size:clamp(38px,10vw,76px);color:var(--ink);max-width:7.2em;line-height:.92}
 .bar{position:absolute;top:calc(12px + env(safe-area-inset-top));inset-inline:16px;display:flex;gap:8px;justify-content:space-between;align-items:center}
 .lang{display:flex;gap:4px;background:#fff8;border-radius:14px;padding:4px}.lang button{min-width:42px;height:38px;border-radius:10px;font-weight:700;font-size:15px}.lang [aria-pressed=true]{background:var(--ink);color:#fff}
 .menu{padding:16px max(16px,env(safe-area-inset-right)) calc(20px + env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr));max-width:760px;width:100%;margin:auto}
@@ -68,7 +68,7 @@ input{font:500 17px Rubik,sans-serif;height:50px;border:2px solid var(--ink);bor
 .tro{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.tro div{background:#fff;border-radius:16px;padding:12px;font-size:14px;line-height:1.25}.tro b{display:block;font:400 19px/1.05 Lalezar,Rubik;margin-block:6px 4px}.tro svg{width:42px;height:42px}.tro .no{opacity:.45}
 #fx{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:12}#fx i{position:absolute;top:-20px;width:11px;height:16px;border-radius:3px;animation:fall 3s linear forwards}
 .say{background:var(--sky2);border-radius:16px;padding:12px 14px;font-weight:500}
-@media(orientation:landscape) and (min-width:760px){.game{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);height:100%}.hd{grid-column:1/-1}.map{display:grid;place-items:center}.map svg{max-height:calc(100vh - 66px);height:100%}.panel{overflow:auto;height:100%}.nav{inset-inline-start:53.5%}.home{flex-direction:row}.poster{flex:1.25}.menu{flex:1;align-content:center}.end{flex-direction:row}.end .sc{height:auto;flex:1}.end .in{flex:1;align-content:center;overflow:auto}.game.tv{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}}
+@media(orientation:landscape) and (min-width:760px){.poster{min-height:0}.game{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);height:100%}.hd{grid-column:1/-1}.map{display:grid;place-items:center}.map svg{max-height:calc(100vh - 66px);height:100%}.panel{overflow:auto;height:100%}.nav{inset-inline-start:53.5%}.home{flex-direction:row}.poster{flex:1.25}.menu{flex:1;align-content:center}.end{flex-direction:row}.end .sc{height:auto;flex:1}.end .in{flex:1;align-content:center;overflow:auto}.game.tv{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}}
 @media(min-width:1500px){body{font-size:24px}.b{font-size:32px;min-height:74px}h2{font-size:52px}h3{font-size:34px}.hd b{font-size:32px}.hd small,.nav button,.c,.menu small,.case small{font-size:20px}.in,.menu,.panel{max-width:1000px}.tk{width:70px;height:70px}}
 </style>
 <script>
