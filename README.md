@@ -37,6 +37,10 @@ Cette nuit, quelqu'un a assommé le gardien et éteint le phare. Qui, avec quoi,
 
 Une fois la page ouverte, aucune connexion n'est nécessaire : le code suffit à donner les bonnes cartes à chacun.
 
+## Arrêter ou reprendre
+
+Le bouton maison met la partie en pause. Vous pouvez continuer, revenir au menu en gardant la partie, ou l'arrêter définitivement après confirmation. Étoiles, rangs et trophées sont toujours conservés.
+
 ## À débloquer
 
 - 12 rangs, de Mousse à Gardien du phare
